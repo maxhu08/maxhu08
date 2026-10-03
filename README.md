@@ -5,7 +5,6 @@
 
 <div align="center">
   <a href="https://www.youtube.com/@maxhudotdev"><img src="./assets/youtube-badge.svg"/></a>
-  <a href="https://odysee.com/@maxhudotdev:c"><img src="./assets/odysee-badge.svg"/></a>
   <a href="https://maxhu.dev/"><img src="./assets/website-badge.svg"/></a>
   <a href="https://blog.maxhu.dev/"><img src="./assets/blog-badge.svg"/></a>
   <a href="https://github.com/antonkomarev/github-profile-views-counter"><img src="https://komarev.com/ghpvc/?username=maxhu08&color=grey&style=for-the-badge"></a>
